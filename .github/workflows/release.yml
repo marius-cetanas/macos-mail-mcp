@@ -63,7 +63,7 @@ jobs:
       # into a generated .npmrc, and an empty token still reads as configured
       # auth, so npm skips OIDC and publishes anonymously (actions/setup-node#1551).
       # No `cache`: npm advises against caching in release builds.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
 
